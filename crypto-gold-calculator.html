@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto & Gold Profit Loss Calculator</title>
+  <meta name="description" content="Free crypto and gold profit or loss calculator. Calculate gains, losses and returns instantly.">
+  <link rel="stylesheet" href="crypto-gold-calculator.css">
+</head>
+<body>
+  <h1>Crypto & Gold Profit / Loss Calculator</h1>
+
+  <!-- Crypto Calculator -->
+  <div class="card">
+    <h2>Crypto Profit Calculator</h2>
+
+    <label>Buy Price (USD)</label>
+    <input type="number" id="cryptoBuy" placeholder="e.g. 20000">
+
+    <label>Sell Price (USD)</label>
+    <input type="number" id="cryptoSell" placeholder="e.g. 25000">
+
+    <label>Amount (Coins)</label>
+    <input type="number" id="cryptoAmount" placeholder="e.g. 0.5">
+
+    <button onclick="calculateCrypto()">Calculate</button>
+
+    <p id="cryptoResult"></p>
+  </div>
+
+  <!-- Gold Calculator -->
+  <div class="card">
+    <h2>Gold Profit Calculator</h2>
+
+    <label>Buy Price (per unit)</label>
+    <input type="number" id="goldBuy" placeholder="e.g. 1800">
+
+    <label>Sell Price (per unit)</label>
+    <input type="number" id="goldSell" placeholder="e.g. 2000">
+
+    <label>Quantity</label>
+    <input type="number" id="goldAmount" placeholder="e.g. 1">
+
+    <button onclick="calculateGold()">Calculate</button>
+
+    <p id="goldResult"></p>
+  </div>
+
+  <footer>
+    <p>Free online calculator • No signup required</p>
+  </footer>
+
+  <script src="crypto-gold-calculator.js"></script>
+</body>
+<nav>
+  <a href="crypto-gold-calculator.html">Home</a> |
+  <a href="about.html">About</a> |
+  <a href="privacy.html">Privacy Policy</a> |
+  <a href="contact.html">Contact</a>
+</nav>
+</html>
